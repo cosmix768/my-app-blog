@@ -1,7 +1,7 @@
 export default function Home() {
   return (
     <div className="flex min-h-0 flex-col flex-1 items-center justify-center bg-orange-100 text-black">
-      <nav className="flex items-center justify-between w-full px-4 bg-yellow-100">
+      <div className="flex items-center justify-between w-full px-4 bg-yellow-100">
         <div className="">
           <a href="/" className="flex items-center ">
             <span className="hover:translate-y-0.5 ">👾</span>
@@ -13,7 +13,7 @@ export default function Home() {
             <span className="hover:translate-y-0.5 ">g</span>
           </a>
         </div>
-        <div className="flex">
+        <nav className="flex">
           <a href="/about" className="p-2 hover:underline transform transition duration-300 ease-in-out hover:scale-105">
             About
           </a>
@@ -23,8 +23,8 @@ export default function Home() {
           <a href="/suggestions" className="p-2 hover:underline transform transition duration-300 ease-in-out hover:scale-105">
             Suggestions
           </a>
-        </div>
-      </nav>
+        </nav>
+      </div>
       <main className="flex flex-1 w-full max-w-5xl flex-col items-center justify-between py-32 px-16  bg-white">
         <div>
           <h1 className="text-6xl font-bold mb-4">Welcome to My Blog</h1>
